@@ -1,0 +1,9 @@
+{
+  "id": "heading-demoter-script",
+  "name": "Heading Demoter",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "通过右键菜单批量增加选中区域的标题级别",
+  "author": "Zhan",
+  "isDesktopOnly": false
+}
